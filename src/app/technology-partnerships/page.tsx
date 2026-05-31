@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Cpu } from "lucide-react";
 import { CTASection } from "@/components/CTASection";
 import { FeatureCard } from "@/components/FeatureCard";
@@ -9,8 +9,8 @@ import { heroImages, technologyFeatures, technologyInsights } from "@/data/conte
 
 export const metadata: Metadata = {
   title: "Digital Economy & AI",
-  description: "BEST Arabia supports AI, big data, machine learning, digital payments, blockchain applications, smart logistics, smart trade systems, and predictive analytics.",
-  keywords: ["BEST Arabia AI", "digital economy", "FinTech", "smart trade systems", "predictive analytics"],
+  description: "BST Arabia supports AI, big data, machine learning, digital payments, blockchain applications, smart logistics, smart trade systems, and predictive analytics.",
+  keywords: ["BST Arabia AI", "digital economy", "FinTech", "smart trade systems", "predictive analytics"],
   alternates: { canonical: "/technology-partnerships" }
 };
 
@@ -20,7 +20,7 @@ export default function TechnologyPartnershipsPage() {
       <HeroSection
         eyebrow="Digital Economy & AI"
         title="Digital transformation for trade, investment, smart transportation, finance, innovation, and sustainability"
-        subtitle="BEST Arabia embraces artificial intelligence, big data, machine learning, digital payments, blockchain applications, smart transportation, smart logistics, smart supply chain, smart trade systems, predictive analytics, and digital transformation."
+        subtitle="BST Arabia embraces artificial intelligence, big data, machine learning, digital payments, blockchain applications, smart transportation, smart logistics, smart supply chain, smart trade systems, predictive analytics, and digital transformation."
         image={heroImages.technology}
         ctas={[{ label: "Become a Technology Partner", href: "/contact", variant: "light" }, { label: "Request Integration Brief", href: "/contact", variant: "secondary" }]}
       />
@@ -46,7 +46,7 @@ export default function TechnologyPartnershipsPage() {
       <RichInfoSection
         eyebrow="Digital architecture"
         title="Technology capabilities that can become platform modules"
-        description="BEST Platform can grow into a connected operating system for Saudi-Sudan trade, finance, logistics, and opportunity intelligence."
+        description="BST Arabia can grow into a connected operating system for Saudi-Sudan trade, finance, logistics, and opportunity intelligence."
         items={technologyInsights}
       />
       <CTASection />

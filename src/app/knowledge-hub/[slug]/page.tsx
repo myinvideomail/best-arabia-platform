@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
 
   return {
     title: article?.title ?? "Knowledge Guide",
-    description: article?.excerpt ?? "BEST Platform knowledge guide.",
+    description: article?.excerpt ?? "BST Arabia knowledge guide.",
     alternates: { canonical: `/knowledge-hub/${slug}` }
   };
 }
@@ -52,7 +52,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           <aside className="h-fit rounded-lg border border-slate-200 bg-best-mist p-6">
             <BookOpen className="h-8 w-8 text-best-green" />
             <h2 className="mt-4 text-2xl font-bold text-best-navy">Guide summary</h2>
-            <p className="mt-3 leading-7 text-slate-600">Use this guide as a starting point, then request a market report, investment brief, logistics quote, or partner introduction through BEST Platform.</p>
+            <p className="mt-3 leading-7 text-slate-600">Use this guide as a starting point, then request a market report, investment brief, logistics quote, or partner introduction through BST Arabia.</p>
             <div className="mt-6"><ButtonLink href="/contact">Request Support</ButtonLink></div>
           </aside>
           <article>

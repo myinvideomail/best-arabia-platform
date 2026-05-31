@@ -30,6 +30,9 @@ Thumbs.db
 .vscode/
 .idea/
 
+# generated archives
+*.zip
+
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts

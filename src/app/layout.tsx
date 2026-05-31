@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import "./globals.css";
 import { Analytics } from "@/components/Analytics";
 import { ConsentBanner } from "@/components/ConsentBanner";
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default: siteConfig.title,
-    template: "%s | BEST Arabia"
+    template: "%s | BST Arabia"
   },
   description: siteConfig.description,
   keywords: siteConfig.keywords,
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     description: siteConfig.description,
     url: siteConfig.url,
     siteName: siteConfig.name,
-    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: "BEST Arabia digital economy gateway" }],
+    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: "BST Arabia digital economy gateway" }],
     locale: "en_US",
     type: "website"
   },

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { CheckCircle2 } from "lucide-react";
 import { CTASection } from "@/components/CTASection";
 import { HeroSection } from "@/components/HeroSection";
@@ -8,9 +8,9 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { aboutInsights, heroImages, partners } from "@/data/content";
 
 export const metadata: Metadata = {
-  title: "About BEST Arabia",
-  description: "Learn about BEST Arabia's vision, mission, leadership, ethics, values, and role as a modern Silk Road 2030 platform.",
-  keywords: ["BEST Arabia", "Raed H Habiss", "CONNECT2030", "Baseera SmartTech", "OIC countries"],
+  title: "About BST Arabia",
+  description: "Learn about BST Arabia's vision, mission, leadership, ethics, values, and role as a modern Silk Road 2030 platform.",
+  keywords: ["BST Arabia", "Raed H Habiss", "CONNECT2030", "Baseera SmartTech", "OIC countries"],
   alternates: { canonical: "/about" }
 };
 
@@ -19,7 +19,7 @@ export default function AboutPage() {
     "Facilitate USD 10 Billion in trade and investment opportunities by 2030.",
     "Connect over 1,000 companies annually.",
     "Establish at least 20 PPP and BOT projects annually.",
-    "Organize the annual BEST Arabia Summit with over 5,000 participants.",
+    "Organize the annual BST Arabia Summit with over 5,000 participants.",
     "Support 1,000 SMEs in market expansion.",
     "Create 10 strategic trade and logistics hubs.",
     "Accelerate 100 startups annually.",
@@ -31,11 +31,11 @@ export default function AboutPage() {
   return (
     <>
       <HeroSection
-        eyebrow="About BEST Arabia"
+        eyebrow="About BST Arabia"
         title="Connecting horizons, building prosperity from Makkah to the world"
-        subtitle="BEST Arabia connects governments, investors, entrepreneurs, manufacturers, logistics providers, innovators, financial institutions, and development partners through one trusted digital economy ecosystem."
+        subtitle="BST Arabia connects governments, investors, entrepreneurs, manufacturers, logistics providers, innovators, financial institutions, and development partners through one trusted digital economy ecosystem."
         image={heroImages.about}
-        ctas={[{ label: "Why BEST Arabia", href: "#why", variant: "light" }, { label: "Our Leadership", href: "#leadership", variant: "secondary" }]}
+        ctas={[{ label: "Why BST Arabia", href: "#why", variant: "light" }, { label: "Our Leadership", href: "#leadership", variant: "secondary" }]}
       />
       <section id="why" className="py-20">
         <div className="container-padded grid gap-8 lg:grid-cols-2">
@@ -51,7 +51,7 @@ export default function AboutPage() {
       </section>
       <section className="bg-best-mist py-20">
         <div className="container-padded">
-          <SectionHeader eyebrow="Strategic objectives" title="What BEST Arabia is designed to achieve by 2030" />
+          <SectionHeader eyebrow="Strategic objectives" title="What BST Arabia is designed to achieve by 2030" />
           <div className="mt-10 grid gap-4 md:grid-cols-2">
             {objectives.map((objective) => (
               <div key={objective} className="flex items-center gap-3 rounded-lg bg-white p-5 shadow-sm">
@@ -67,7 +67,7 @@ export default function AboutPage() {
           <SectionHeader
             eyebrow="Our leadership"
             title="Mr. Raed H. Habiss"
-            description="Founder and Strategic Visionary of BEST Arabia, bringing decades of experience in aviation, trade development, investment promotion, tourism, technology, and international business."
+            description="Founder and Strategic Visionary of BST Arabia, bringing decades of experience in aviation, trade development, investment promotion, tourism, technology, and international business."
           />
           <div className="rounded-lg border border-slate-200 bg-white p-8 shadow-sm">
             <h3 className="text-2xl font-bold text-best-navy">Leadership experience</h3>
@@ -91,7 +91,7 @@ export default function AboutPage() {
       <RichInfoSection
         eyebrow="Why it matters"
         title="A platform model for long-term economic cooperation"
-        description="BEST Arabia is designed to create a true win-win ecosystem where governments, businesses, investors, entrepreneurs, and communities prosper together."
+        description="BST Arabia is designed to create a true win-win ecosystem where governments, businesses, investors, entrepreneurs, and communities prosper together."
         items={aboutInsights}
       />
       <CTASection />

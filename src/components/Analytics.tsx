@@ -1,4 +1,4 @@
-import Script from "next/script";
+﻿import Script from "next/script";
 import { env } from "@/lib/env";
 
 export function Analytics() {
@@ -7,7 +7,7 @@ export function Analytics() {
   return (
     <>
       <Script src={`https://www.googletagmanager.com/gtag/js?id=${env.gaId}`} strategy="afterInteractive" />
-      <Script id="best-platform-analytics" strategy="afterInteractive">
+      <Script id="bst-arabia-analytics" strategy="afterInteractive">
         {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}

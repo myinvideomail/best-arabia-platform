@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { LockKeyhole, Tags } from "lucide-react";
 import { ButtonLink } from "@/components/ButtonLink";
 import { CTASection } from "@/components/CTASection";
@@ -10,8 +10,8 @@ import { investmentCategories } from "@/data/investments";
 
 export const metadata: Metadata = {
   title: "Investment Marketplace",
-  description: "Explore BEST Arabia gated investment opportunity categories across transportation, minerals, agriculture, energy, manufacturing, trade, healthcare, technology, education, and more.",
-  keywords: ["BEST Arabia investment", "investment categories", "PPP projects", "BOT projects", "premium investment opportunities"],
+  description: "Explore BST Arabia gated investment opportunity categories across transportation, minerals, agriculture, energy, manufacturing, trade, healthcare, technology, education, and more.",
+  keywords: ["BST Arabia investment", "investment categories", "PPP projects", "BOT projects", "premium investment opportunities"],
   alternates: { canonical: "/investment-opportunities" }
 };
 
@@ -23,7 +23,7 @@ export default function InvestmentOpportunitiesPage() {
       <HeroSection
         eyebrow="Layer 2: Investment Marketplace"
         title="A gated investment catalogue for serious subscribers"
-        subtitle="Browse categories, subcategories, and opportunity names publicly. Full investment details, project briefs, data, and contacts are unlocked for paid BEST Arabia subscribers."
+        subtitle="Browse categories, subcategories, and opportunity names publicly. Full investment details, project briefs, data, and contacts are unlocked for paid BST Arabia subscribers."
         image={heroImages.investment}
         ctas={[
           { label: "Subscribe to Unlock Details", href: "/subscriptions", variant: "light" },
@@ -98,7 +98,7 @@ export default function InvestmentOpportunitiesPage() {
             <p className="text-sm font-bold uppercase tracking-[0.24em] text-best-gold">Premium access rule</p>
             <h2 className="mt-3 text-3xl font-bold md:text-4xl">Opportunity names are public. Details are for subscribers.</h2>
             <p className="mt-4 max-w-3xl leading-8 text-slate-200">
-              This protects project sponsors, contact information, investor briefings, early-stage PPP/BOT concepts, and premium market intelligence while still showing the breadth of the BEST Arabia opportunity pipeline.
+              This protects project sponsors, contact information, investor briefings, early-stage PPP/BOT concepts, and premium market intelligence while still showing the breadth of the BST Arabia opportunity pipeline.
             </p>
           </div>
           <div className="flex flex-wrap gap-3 lg:justify-end">
@@ -111,7 +111,7 @@ export default function InvestmentOpportunitiesPage() {
       <RichInfoSection
         eyebrow="Investor workflow"
         title="From category discovery to paid investment intelligence"
-        description="BEST Arabia helps structure opportunities into a premium pipeline for governments, investors, sponsors, developers, operators, and development institutions."
+        description="BST Arabia helps structure opportunities into a premium pipeline for governments, investors, sponsors, developers, operators, and development institutions."
         tone="mist"
         items={investmentInsights}
       />

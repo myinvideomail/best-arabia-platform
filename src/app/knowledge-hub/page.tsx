@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { BookOpen, Clock } from "lucide-react";
@@ -10,8 +10,8 @@ import { articles, heroImages } from "@/data/content";
 
 export const metadata: Metadata = {
   title: "Knowledge Hub",
-  description: "Access BEST Arabia market reports, country in focus insights, investment reports, market analysis, government initiatives, and success stories.",
-  keywords: ["BEST Arabia knowledge hub", "country in focus", "market reports", "investment reports", "OIC market analysis"],
+  description: "Access BST Arabia market reports, country in focus insights, investment reports, market analysis, government initiatives, and success stories.",
+  keywords: ["BST Arabia knowledge hub", "country in focus", "market reports", "investment reports", "OIC market analysis"],
   alternates: { canonical: "/knowledge-hub" }
 };
 

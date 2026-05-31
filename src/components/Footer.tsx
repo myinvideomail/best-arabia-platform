@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { navigation } from "@/data/navigation";
 import { env } from "@/lib/env";
@@ -34,7 +34,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10 py-5">
         <div className="container-padded flex flex-col gap-3 text-sm text-slate-400 md:flex-row md:items-center md:justify-between">
-          <p>© 2026 BEST Arabia. All rights reserved.</p>
+          <p>© 2026 BST Arabia. All rights reserved.</p>
           <div className="flex flex-wrap gap-4">
             <Link href="/privacy-policy" className="hover:text-white">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white">Terms</Link>

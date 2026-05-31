@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { CalendarCheck } from "lucide-react";
 import { EventCard } from "@/components/EventCard";
 import { HeroSection } from "@/components/HeroSection";
@@ -9,9 +9,9 @@ import { eventInsights, heroImages } from "@/data/content";
 import { events } from "@/data/events";
 
 export const metadata: Metadata = {
-  title: "BEST Arabia Summit & Awards",
-  description: "Join the annual BEST Arabia Summit, Excellence Awards, investment forum, trade exhibition, country showcases, startup demo day, and government roundtables.",
-  keywords: ["BEST Arabia Summit", "BEST Arabia Excellence Awards", "Golden Key Accelerator", "investment forum", "trade exhibition"],
+  title: "BST Arabia Summit & Awards",
+  description: "Join the annual BST Arabia Summit, Excellence Awards, investment forum, trade exhibition, country showcases, startup demo day, and government roundtables.",
+  keywords: ["BST Arabia Summit", "BST Arabia Excellence Awards", "Golden Key Accelerator", "investment forum", "trade exhibition"],
   alternates: { canonical: "/events-workshops" }
 };
 
@@ -22,8 +22,8 @@ export default function EventsWorkshopsPage() {
     <>
       <HeroSection
         eyebrow="Summit and awards"
-        title="The annual BEST Arabia Summit, Excellence Awards, and Golden Key Accelerator showcase"
-        subtitle="Held every February, BEST Arabia brings together investment forums, trade exhibitions, country showcases, excellence awards, startup demo day, accelerator graduation, government roundtables, investor meetings, and industry workshops."
+        title="The annual BST Arabia Summit, Excellence Awards, and Golden Key Accelerator showcase"
+        subtitle="Held every February, BST Arabia brings together investment forums, trade exhibitions, country showcases, excellence awards, startup demo day, accelerator graduation, government roundtables, investor meetings, and industry workshops."
         image={heroImages.events}
         ctas={[{ label: "Register Interest", href: "/contact", variant: "light" }, { label: "Host an Event", href: "/contact", variant: "secondary" }]}
       />

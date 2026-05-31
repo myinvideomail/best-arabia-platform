@@ -1,14 +1,14 @@
-import { env } from "@/lib/env";
+﻿import { env } from "@/lib/env";
 
 export const siteConfig = {
-  name: "BEST Arabia",
+  name: "BST Arabia",
   tagline: "Connecting Horizons, Building Prosperity",
   url: env.siteUrl,
-  title: "BEST Arabia | Digital Economy, Inter-Trade, Investment & Innovation Platform",
+  title: "BST Arabia | Digital Economy, Inter-Trade, Investment & Innovation Platform",
   description:
-    "BEST Arabia connects MENA, Africa, OIC countries, and global economies through trade, investment, logistics, FinTech, innovation, entrepreneurship, and digital transformation.",
+    "BST Arabia connects MENA, Africa, OIC countries, and global economies through trade, investment, logistics, FinTech, innovation, entrepreneurship, and digital transformation.",
   keywords: [
-    "BEST Arabia",
+    "BST Arabia",
     "digital economy",
     "smart transportation",
     "smart logistics",
@@ -23,13 +23,13 @@ export const siteConfig = {
     "OIC investment",
     "MENA Africa trade",
     "Golden Key Accelerator",
-    "BEST Arabia Summit",
+    "BST Arabia Summit",
     "Vision 2030",
     "Made in Saudi",
     "Silk Road 2030",
     "Jeddah Makkah economic corridor"
   ],
-  ogImage: "/og-best-platform.svg"
+  ogImage: "/og-bst-arabia-platform.svg"
 };
 
 export const imageFor = (id: string, w = 1200) =>

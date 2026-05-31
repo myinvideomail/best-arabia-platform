@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { HeroSection } from "@/components/HeroSection";
 import { MarketplaceFilters } from "@/components/MarketplaceFilters";
 import { Newsletter } from "@/components/Newsletter";
@@ -8,8 +8,8 @@ import { heroImages, marketplaceInsights } from "@/data/content";
 
 export const metadata: Metadata = {
   title: "Inter-Trade Marketplace",
-  description: "BEST Arabia inter-trade marketplace connects buyers, sellers, Saudi manufacturers, exporters, importers, distributors, and global trade leads.",
-  keywords: ["BEST Arabia marketplace", "inter-trade", "B2B marketplace", "RFQ", "OIC trade", "Made in Saudi"],
+  description: "BST Arabia inter-trade marketplace connects buyers, sellers, Saudi manufacturers, exporters, importers, distributors, and global trade leads.",
+  keywords: ["BST Arabia marketplace", "inter-trade", "B2B marketplace", "RFQ", "OIC trade", "Made in Saudi"],
   alternates: { canonical: "/marketplace" }
 };
 
@@ -19,7 +19,7 @@ export default function MarketplacePage() {
       <HeroSection
         eyebrow="Layer 1: Inter-Trade Marketplace"
         title="The premier digital marketplace connecting OIC, Africa, and global buyers and sellers"
-        subtitle="BEST Arabia facilitates seamless trade between exporters, importers, manufacturers, distributors, wholesalers, retailers, Saudi factories, and international buyers."
+        subtitle="BST Arabia facilitates seamless trade between exporters, importers, manufacturers, distributors, wholesalers, retailers, Saudi factories, and international buyers."
         image={heroImages.marketplace}
         ctas={[{ label: "Request for Quotation", href: "/contact", variant: "light" }, { label: "List Your Company", href: "/contact", variant: "secondary" }]}
       />
@@ -31,7 +31,7 @@ export default function MarketplacePage() {
       </section>
       <RichInfoSection
         eyebrow="Marketplace intelligence"
-        title="How BEST Arabia supports trusted inter-regional trade"
+        title="How BST Arabia supports trusted inter-regional trade"
         description="The marketplace captures commercial intent, organizes supplier information, reduces trade barriers, and connects product demand with logistics, finance, advisory, and market intelligence."
         tone="mist"
         items={marketplaceInsights}

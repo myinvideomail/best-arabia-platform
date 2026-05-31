@@ -1,4 +1,4 @@
-import {
+﻿import {
   BadgeCheck,
   Banknote,
   Blocks,
@@ -166,7 +166,7 @@ const articleDetails: Record<string, { slug: string; excerpt: string; sections: 
     sections: [
       "Start with product classification, HS code confirmation, certificates of origin, commercial invoice structure, packing list standards, and buyer due diligence.",
       "Build a logistics plan that connects factory pickup, port handling, customs clearance, insurance, warehousing, and final delivery responsibilities.",
-      "Use BEST Platform to identify buyers, issue RFQs, request shipping quotes, compare corridors, and prepare a partner-ready export file."
+      "Use BST Arabia to identify buyers, issue RFQs, request shipping quotes, compare corridors, and prepare a partner-ready export file."
     ]
   },
   "How to Export from Sudan to Saudi Arabia": {
@@ -184,7 +184,7 @@ const articleDetails: Record<string, { slug: string; excerpt: string; sections: 
     sections: [
       "Free zones can support storage, packaging, light processing, re-export, company presence, exhibitions, and regional distribution.",
       "Port Sudan offers logistics value for Red Sea trade, while Khartoum can support business development, meetings, and national market access.",
-      "BEST Platform positions free zones as a structured bridge for Saudi companies entering Sudan and for Sudanese companies expanding outward."
+      "BST Arabia positions free zones as a structured bridge for Saudi companies entering Sudan and for Sudanese companies expanding outward."
     ]
   },
   "Agriculture Investment in Sudan": {
@@ -193,7 +193,7 @@ const articleDetails: Record<string, { slug: string; excerpt: string; sections: 
     sections: [
       "Sudan's agriculture opportunity spans crop production, irrigation rehabilitation, storage, aggregation, milling, packaging, and export development.",
       "Investors should assess land access, water, operating partners, logistics, quality systems, offtake agreements, and phased capital deployment.",
-      "BEST Platform can organize project briefs, partner discovery, buyer demand, and logistics assumptions into an investable pipeline."
+      "BST Arabia can organize project briefs, partner discovery, buyer demand, and logistics assumptions into an investable pipeline."
     ]
   },
   "Logistics Corridors Between Saudi Arabia and Sudan": {
@@ -202,7 +202,7 @@ const articleDetails: Record<string, { slug: string; excerpt: string; sections: 
     sections: [
       "Corridor planning should compare cost, speed, cargo sensitivity, port handling, customs requirements, and final-mile delivery needs.",
       "Cold-chain and livestock cargo need temperature monitoring, health documentation, proof of delivery, and exception alerts.",
-      "BEST Platform links buyers and sellers with shipment booking, transport quotes, GPS tracking, warehousing, and cargo condition reporting."
+      "BST Arabia links buyers and sellers with shipment booking, transport quotes, GPS tracking, warehousing, and cargo condition reporting."
     ]
   },
   "Solar Energy Opportunities": {
@@ -211,7 +211,7 @@ const articleDetails: Record<string, { slug: string; excerpt: string; sections: 
     sections: [
       "Solar investment can support industrial zones, farms, water pumping, cold storage, logistics hubs, and public infrastructure resilience.",
       "Project preparation should define site data, grid/off-grid model, offtakers, permits, storage needs, operating responsibilities, and financing.",
-      "Technology partners can list equipment, services, EPC capacity, and maintenance models through BEST Platform."
+      "Technology partners can list equipment, services, EPC capacity, and maintenance models through BST Arabia."
     ]
   },
   "Livestock Trade Guide": {
@@ -220,7 +220,7 @@ const articleDetails: Record<string, { slug: string; excerpt: string; sections: 
     sections: [
       "Livestock trade requires reliable sourcing, health checks, quarantine planning, transport welfare, route timing, and buyer specification alignment.",
       "Processing and cold-chain models can add value through slaughtering, packaging, quality control, and temperature-monitored delivery.",
-      "BEST Platform helps connect suppliers, processors, transporters, cold stores, and buyers in one coordinated workflow."
+      "BST Arabia helps connect suppliers, processors, transporters, cold stores, and buyers in one coordinated workflow."
     ]
   },
   "Saudi Vision 2030 and Sudan Reconstruction Opportunities": {
@@ -229,7 +229,7 @@ const articleDetails: Record<string, { slug: string; excerpt: string; sections: 
     sections: [
       "Vision 2030 creates momentum around industrial growth, logistics, food security, private-sector expansion, and international partnerships.",
       "Sudan reconstruction needs infrastructure, agriculture, energy, housing, logistics, manufacturing, digital services, and institutional capacity.",
-      "BEST Platform can translate strategic alignment into projects, events, procurement opportunities, technology partnerships, and investment briefs."
+      "BST Arabia can translate strategic alignment into projects, events, procurement opportunities, technology partnerships, and investment briefs."
     ]
   }
 };
@@ -282,7 +282,7 @@ export const investmentInsights = [
   },
   {
     title: "Investor matching",
-    description: "BEST Platform can match strategic investors, operators, developers, financiers, technology providers, and public sector stakeholders.",
+    description: "BST Arabia can match strategic investors, operators, developers, financiers, technology providers, and public sector stakeholders.",
     points: ["Saudi capital and expertise", "Sudan development priorities", "PPP and operating partner models"]
   },
   {
@@ -367,7 +367,7 @@ export const eventInsights = [
 export const aboutInsights = [
   {
     title: "Trusted bridge",
-    description: "BEST Platform is positioned as a practical economic bridge, not only a directory, connecting opportunity discovery with execution.",
+    description: "BST Arabia is positioned as a practical economic bridge, not only a directory, connecting opportunity discovery with execution.",
     points: ["Trade", "Investment", "Logistics and events"]
   },
   {

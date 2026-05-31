@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { placeholderTranslations, translations } from "@/lib/translations";
@@ -63,7 +63,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const [language, setLanguageState] = useState<Language>("en");
 
   useEffect(() => {
-    const stored = window.localStorage.getItem("best-platform-language");
+    const stored = window.localStorage.getItem("bst-arabia-platform-language");
     if (stored === "ar" || stored === "en") setLanguageState(stored);
   }, []);
 
@@ -71,7 +71,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     document.documentElement.lang = language;
     document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
     document.body.classList.toggle("font-arabic", language === "ar");
-    window.localStorage.setItem("best-platform-language", language);
+    window.localStorage.setItem("bst-arabia-platform-language", language);
     let frame = window.requestAnimationFrame(() => translateDom(language));
     const observer = new MutationObserver(() => {
       window.cancelAnimationFrame(frame);

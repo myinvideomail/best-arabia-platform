@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 
@@ -39,7 +39,7 @@ export function ContactForm() {
     setLoading(false);
     if (response.ok) {
       form.reset();
-      setStatus("Thank you. Your submission has been captured for the BEST Platform team.");
+      setStatus("Thank you. Your submission has been captured for the BST Arabia team.");
     } else {
       setStatus("We could not submit the form. Please check the fields and try again.");
     }

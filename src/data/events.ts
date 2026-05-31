@@ -1,4 +1,4 @@
-import { imageFor } from "@/lib/site";
+﻿import { imageFor } from "@/lib/site";
 
 export type EventItem = {
   title: string;
@@ -11,7 +11,7 @@ export type EventItem = {
 
 export const events: EventItem[] = [
   {
-    title: "Annual BEST Arabia Summit",
+    title: "Annual BST Arabia Summit",
     type: "Investment Forum",
     date: "February 2027",
     location: "Jeddah-Makkah Region",
@@ -19,7 +19,7 @@ export const events: EventItem[] = [
     image: imageFor("photo-1511578314322-379afb476865")
   },
   {
-    title: "BEST Arabia Excellence Awards",
+    title: "BST Arabia Excellence Awards",
     type: "Awards",
     date: "February 2027",
     location: "Jeddah",

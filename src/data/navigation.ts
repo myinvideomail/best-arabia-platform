@@ -1,4 +1,4 @@
-export type NavItem = {
+﻿export type NavItem = {
   label: string;
   href: string;
   children?: { label: string; href: string }[];
@@ -79,7 +79,7 @@ export const navigation: NavItem[] = [
     label: "Summit & Awards",
     href: "/events-workshops",
     children: [
-      "BEST Arabia Summit",
+      "BST Arabia Summit",
       "Investment Forum",
       "Trade Exhibition",
       "Excellence Awards",

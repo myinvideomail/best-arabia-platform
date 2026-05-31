@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { ButtonLink } from "@/components/ButtonLink";
 import { FreeZoneAdvantageCard } from "@/components/FreeZoneAdvantageCard";
 import { HeroSection } from "@/components/HeroSection";
@@ -8,8 +8,8 @@ import { freeZoneAdvantages, freeZoneInsights, heroImages } from "@/data/content
 
 export const metadata: Metadata = {
   title: "Hubs & Corridors",
-  description: "Explore BEST Arabia strategic hubs, Red Sea ports, Jeddah-Makkah gateway, Sudan Free Zones, OIC corridors, warehousing, and export processing.",
-  keywords: ["BEST Arabia hubs", "Jeddah Makkah gateway", "Red Sea ports", "OIC corridors", "Sudan Free Zones"],
+  description: "Explore BST Arabia strategic hubs, Red Sea ports, Jeddah-Makkah gateway, Sudan Free Zones, OIC corridors, warehousing, and export processing.",
+  keywords: ["BST Arabia hubs", "Jeddah Makkah gateway", "Red Sea ports", "OIC corridors", "Sudan Free Zones"],
   alternates: { canonical: "/free-zones" }
 };
 
@@ -19,13 +19,13 @@ export default function FreeZonesPage() {
       <HeroSection
         eyebrow="Hubs and economic corridors"
         title="From the Jeddah-Makkah region to Africa, OIC countries, and global economies"
-        subtitle="BEST Arabia is anchored in the strategic Jeddah-Makkah region and connected to Red Sea ports, free zones, warehousing, export processing, industrial development, and modern Silk Road corridors."
+        subtitle="BST Arabia is anchored in the strategic Jeddah-Makkah region and connected to Red Sea ports, free zones, warehousing, export processing, industrial development, and modern Silk Road corridors."
         image={heroImages.freeZones}
         ctas={[{ label: "Explore Free Zone Opportunities", href: "/contact", variant: "light" }]}
       />
       <section className="py-20">
         <div className="container-padded">
-          <SectionHeader eyebrow="Platform advantage" title="A practical route into MENA, Africa, OIC markets, and global trade lanes" description="BEST Arabia links strategic logistics hubs, Saudi industrial capacity, Sudan Free Zones, Red Sea routes, and investor services into an integrated expansion pathway." />
+          <SectionHeader eyebrow="Platform advantage" title="A practical route into MENA, Africa, OIC markets, and global trade lanes" description="BST Arabia links strategic logistics hubs, Saudi industrial capacity, Sudan Free Zones, Red Sea routes, and investor services into an integrated expansion pathway." />
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {freeZoneAdvantages.map((item) => <FreeZoneAdvantageCard key={item.title} {...item} />)}
           </div>

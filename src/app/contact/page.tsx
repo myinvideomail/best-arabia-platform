@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { ContactForm } from "@/components/ContactForm";
 import { HeroSection } from "@/components/HeroSection";
 import { RichInfoSection } from "@/components/RichInfoSection";
@@ -7,8 +7,8 @@ import { contactInsights, heroImages } from "@/data/content";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contact BEST Platform, submit a company, product, investment opportunity, logistics request, or partnership proposal.",
-  keywords: ["contact BEST Platform", "submit product", "submit investment opportunity", "request logistics service", "partner with us"],
+  description: "Contact BST Arabia, submit a company, product, investment opportunity, logistics request, or partnership proposal.",
+  keywords: ["contact BST Arabia", "submit product", "submit investment opportunity", "request logistics service", "partner with us"],
   alternates: { canonical: "/contact" }
 };
 
@@ -20,14 +20,14 @@ export default function ContactPage() {
       <HeroSection
         eyebrow="Contact"
         title="Start a trade, investment, logistics, or partnership conversation"
-        subtitle="Use one form to reach BEST Platform for company listings, products, opportunities, shipment requests, technology partnerships, and event collaboration."
+        subtitle="Use one form to reach BST Arabia for company listings, products, opportunities, shipment requests, technology partnerships, and event collaboration."
         image={heroImages.contact}
         ctas={[{ label: "Submit Request", href: "#form", variant: "light" }]}
       />
       <section className="py-20">
         <div className="container-padded grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <SectionHeader eyebrow="Submission types" title="Tell us what you want to build through BEST Platform" description="The form supports the key workflows needed by companies, investors, logistics providers, and partners." />
+            <SectionHeader eyebrow="Submission types" title="Tell us what you want to build through BST Arabia" description="The form supports the key workflows needed by companies, investors, logistics providers, and partners." />
             <div className="mt-8 grid gap-3">
               {forms.map((form) => <div key={form} className="rounded-lg border border-slate-200 bg-best-mist p-4 font-bold text-best-navy">{form}</div>)}
             </div>

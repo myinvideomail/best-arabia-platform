@@ -1,0 +1,47 @@
+﻿BST Arabia cPanel Upload Instructions
+=====================================
+
+This ZIP is prepared for cPanel Node.js hosting.
+
+Use cPanel "Setup Node.js App", not plain static public_html hosting.
+
+Recommended cPanel settings:
+
+- Node.js version: 20.x or newer
+- Application mode: Production
+- Application root: bst-arabia-platform
+- Application startup file: app.js
+- Application URL: your live domain or subdomain
+
+After uploading and extracting this ZIP in the cPanel application root, open
+cPanel Terminal or SSH and run:
+
+npm install
+npm run prisma:generate
+npm run prisma:migrate
+npm run build
+
+Then restart the Node.js app from cPanel.
+
+Required environment variables in cPanel:
+
+NODE_ENV=production
+DATABASE_URL=your_postgresql_connection_url
+AUTH_SECRET=your_long_random_secret
+ADMIN_EMAIL=your_admin_email
+ADMIN_PASSWORD_HASH=your_bcrypt_password_hash
+NEXT_PUBLIC_SITE_URL=https://yourdomain.com
+
+Optional:
+
+NEXT_PUBLIC_GA_ID=your_google_analytics_id
+
+Important:
+
+- Do not upload node_modules from your local machine.
+- Do not upload .next from your local machine unless your host specifically
+  asks for a prebuilt app.
+- Do not upload a real .env file containing secrets.
+- The app startup file is app.js.
+- Forms, admin CMS, subscriptions, and APIs require Node.js hosting plus a
+  configured PostgreSQL database.

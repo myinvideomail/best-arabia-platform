@@ -1,4 +1,4 @@
-const { createServer } = require("http");
+﻿const { createServer } = require("http");
 const next = require("next");
 
 const port = Number.parseInt(process.env.PORT || "3000", 10);
@@ -12,6 +12,6 @@ app.prepare().then(() => {
   createServer((request, response) => {
     handle(request, response);
   }).listen(port, hostname, () => {
-    console.log(`BEST Arabia is running on http://${hostname}:${port}`);
+    console.log(`BST Arabia is running on http://${hostname}:${port}`);
   });
 });

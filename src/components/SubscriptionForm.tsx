@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 
@@ -47,7 +47,7 @@ export function SubscriptionForm({ selectedPlan }: { selectedPlan: Plan }) {
         <input name="email" required type="email" placeholder="Business email" className="focus-ring rounded-md border border-slate-300 px-4 py-3" />
         <input name="company" placeholder="Company" className="focus-ring rounded-md border border-slate-300 px-4 py-3" />
         <input name="phone" placeholder="Phone" className="focus-ring rounded-md border border-slate-300 px-4 py-3" />
-        <textarea name="message" placeholder="Tell us what you want to access through BEST Arabia" rows={4} className="focus-ring rounded-md border border-slate-300 px-4 py-3 md:col-span-2" />
+        <textarea name="message" placeholder="Tell us what you want to access through BST Arabia" rows={4} className="focus-ring rounded-md border border-slate-300 px-4 py-3 md:col-span-2" />
       </div>
       <button disabled={loading} className="focus-ring mt-5 rounded-md bg-best-green px-6 py-3 font-bold text-white hover:bg-best-emerald disabled:cursor-not-allowed disabled:opacity-60">
         {loading ? "Submitting..." : "Request Subscription"}

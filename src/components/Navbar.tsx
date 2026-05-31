@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -17,7 +17,7 @@ export function Navbar() {
         <Link href="/" className="focus-ring flex items-center gap-3 rounded-md">
           <span className="flex h-11 w-11 items-center justify-center rounded-md bg-best-green text-lg font-black text-white">B</span>
           <span>
-            <span className="block text-lg font-black tracking-normal text-best-navy">BEST Arabia</span>
+            <span className="block text-lg font-black tracking-normal text-best-navy">BST Arabia</span>
             <span className="block text-xs font-semibold uppercase tracking-[0.18em] text-best-gold">Connecting Horizons</span>
           </span>
         </Link>

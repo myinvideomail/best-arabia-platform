@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 
@@ -17,7 +17,7 @@ export function Newsletter() {
       body: JSON.stringify({ email, source: "website", consent: true })
     });
     setLoading(false);
-    setMessage(response.ok ? "Thank you. You are on the BEST Platform updates list." : "Please enter a valid business email.");
+    setMessage(response.ok ? "Thank you. You are on the BST Arabia updates list." : "Please enter a valid business email.");
     if (response.ok) setEmail("");
   }
 

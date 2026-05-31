@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Award, Building2, CheckCircle2, Globe2, Handshake, HeartHandshake, Landmark, Leaf, Lightbulb, Network, Rocket, ShieldCheck, Truck } from "lucide-react";
@@ -75,7 +75,7 @@ const objectives = [
   "Facilitate USD 10 Billion in trade and investment opportunities by 2030.",
   "Connect over 1,000 companies annually.",
   "Establish at least 20 PPP and BOT projects annually.",
-  "Organize the annual BEST Arabia Summit with over 5,000 participants.",
+  "Organize the annual BST Arabia Summit with over 5,000 participants.",
   "Support 1,000 SMEs in market expansion.",
   "Create 10 strategic trade and logistics hubs.",
   "Accelerate 100 startups annually.",
@@ -90,15 +90,15 @@ export default function HomePage() {
   return (
     <>
       <HeroSection
-        eyebrow="BEST Arabia - Connecting Horizons, Building Prosperity"
+        eyebrow="BST Arabia - Connecting Horizons, Building Prosperity"
         title="Your Smart Platform for the Digital Economy, Inter-Trade, Investment, Innovation, and Transformation"
-        subtitle="Anchored in the strategic Jeddah-Makkah region, BEST Arabia connects MENA countries, East Africa, West Africa, OIC countries, and major global economies including China, India, and South Korea."
+        subtitle="Anchored in the strategic Jeddah-Makkah region, BST Arabia connects MENA countries, East Africa, West Africa, OIC countries, and major global economies including China, India, and South Korea."
         image={heroImages.home}
         ctas={[
           { label: "Join the Platform", href: "/contact", variant: "light" },
           { label: "Explore Inter-Trade", href: "/marketplace", variant: "secondary" },
           { label: "View Investment Gateway", href: "/investment-opportunities", variant: "secondary" },
-          { label: "Discover BEST Summit", href: "/events-workshops", variant: "secondary" }
+          { label: "Discover BST Summit", href: "/events-workshops", variant: "secondary" }
         ]}
       />
 
@@ -107,11 +107,11 @@ export default function HomePage() {
           <SectionHeader
             eyebrow="Welcome onboard"
             title="From Makkah to the World, and from the World to Makkah."
-            description="BEST Arabia is a next-generation digital platform connecting governments, investors, entrepreneurs, manufacturers, logistics providers, innovators, and financial institutions through one integrated ecosystem."
+            description="BST Arabia is a next-generation digital platform connecting governments, investors, entrepreneurs, manufacturers, logistics providers, innovators, and financial institutions through one integrated ecosystem."
           />
           <div className="space-y-5 text-lg leading-9 text-slate-600">
             <p>
-              Leveraging Saudi Vision 2030, the Made in Saudi initiative, Saudi Arabia&apos;s 12,000 factories, strategic Red Sea ports, and the presence of key institutions such as the Islamic Development Bank, OIC organizations, PIF, Saudi Development Bank, Saudi Fund for Development, and SFID-aligned development institutions, BEST Arabia is positioned to become a catalyst for regional economic integration.
+              Leveraging Saudi Vision 2030, the Made in Saudi initiative, Saudi Arabia&apos;s 12,000 factories, strategic Red Sea ports, and the presence of key institutions such as the Islamic Development Bank, OIC organizations, PIF, Saudi Development Bank, Saudi Fund for Development, and SFID-aligned development institutions, BST Arabia is positioned to become a catalyst for regional economic integration.
             </p>
             <p>
               The platform is designed as a modern Silk Road corridor, connecting markets, industries, entrepreneurs, governments, institutional investors, development banks, volunteers, and innovators to create sustainable integration and prosperity for future generations.
@@ -125,7 +125,7 @@ export default function HomePage() {
           <div className="rounded-lg bg-white p-8 shadow-sm">
             <p className="eyebrow">Vision</p>
             <h2 className="mt-3 text-3xl font-bold text-best-navy">To position the Middle East, North Africa, Africa, and OIC countries as the world&apos;s leading economic corridor.</h2>
-            <p className="mt-4 leading-8 text-slate-600">BEST Arabia focuses on trade, investment, innovation, entrepreneurship, and digital transformation as the pillars of shared prosperity.</p>
+            <p className="mt-4 leading-8 text-slate-600">BST Arabia focuses on trade, investment, innovation, entrepreneurship, and digital transformation as the pillars of shared prosperity.</p>
           </div>
           <div className="rounded-lg bg-best-navy p-8 text-white shadow-sm">
             <p className="text-sm font-bold uppercase tracking-[0.24em] text-best-gold">Mission</p>
@@ -137,7 +137,7 @@ export default function HomePage() {
 
       <section className="py-20">
         <div className="container-padded">
-          <SectionHeader eyebrow="Ecosystem architecture" title="The BEST Arabia ecosystem" description="Seven integrated layers connect market demand, capital, smart logistics, finance, expertise, innovation, volunteering, and sustainable integration into one corridor for growth." align="center" />
+          <SectionHeader eyebrow="Ecosystem architecture" title="The BST Arabia ecosystem" description="Seven integrated layers connect market demand, capital, smart logistics, finance, expertise, innovation, volunteering, and sustainable integration into one corridor for growth." align="center" />
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {ecosystemLayers.map((layer) => (
               <a key={layer.title} href={layer.href} className="premium-card block p-6">
@@ -159,7 +159,7 @@ export default function HomePage() {
 
       <RichInfoSection
         eyebrow="Strategic objectives"
-        title="BEST Arabia 2030 targets"
+        title="BST Arabia 2030 targets"
         description="The platform is designed around measurable outcomes for trade, investment, entrepreneurship, smart transportation, smart logistics, smart supply chain, institutional partnerships, volunteer engagement, and sustainable integration."
         tone="mist"
         items={[
@@ -175,7 +175,7 @@ export default function HomePage() {
             <Network className="h-10 w-10 text-best-gold" />
             <h2 className="mt-4 text-3xl font-bold">Smart Sustainable Integration</h2>
             <p className="mt-4 leading-8 text-slate-200">
-              BEST Arabia connects smart transportation, smart logistics, smart supply chain, digital payments, institutional finance, and volunteer expertise into one sustainable economic integration model.
+              BST Arabia connects smart transportation, smart logistics, smart supply chain, digital payments, institutional finance, and volunteer expertise into one sustainable economic integration model.
             </p>
           </div>
           <div className="grid gap-4 md:grid-cols-2 lg:col-span-2">
@@ -197,7 +197,7 @@ export default function HomePage() {
       <section className="py-20">
         <div className="container-padded grid gap-10 lg:grid-cols-[1fr_0.9fr] lg:items-center">
           <div>
-            <SectionHeader eyebrow="Country in Focus" title="A monthly country gateway for trade and investment" description="Every month, BEST Arabia highlights one country with investment reports, trade opportunities, market analysis, government initiatives, success stories, and investor forums." />
+            <SectionHeader eyebrow="Country in Focus" title="A monthly country gateway for trade and investment" description="Every month, BST Arabia highlights one country with investment reports, trade opportunities, market analysis, government initiatives, success stories, and investor forums." />
             <div className="mt-8 flex flex-wrap gap-3">
               {countries.map((country) => (
                 <Link key={country} href="/knowledge-hub" className="focus-ring rounded-md border border-slate-200 bg-white px-4 py-3 text-sm font-bold text-best-navy hover:border-best-green hover:text-best-green">{country}</Link>
@@ -212,12 +212,12 @@ export default function HomePage() {
         <div className="container-padded grid gap-8 md:grid-cols-3">
           <div className="rounded-lg border border-white/10 bg-white/5 p-6">
             <Award className="h-9 w-9 text-best-gold" />
-            <h3 className="mt-4 text-2xl font-bold">BEST Arabia Excellence Awards</h3>
+            <h3 className="mt-4 text-2xl font-bold">BST Arabia Excellence Awards</h3>
             <p className="mt-3 leading-7 text-slate-200">Recognizing excellence in investment, manufacturing, trade, logistics, innovation, entrepreneurship, digital transformation, tourism, agriculture, sustainability, and FDI attraction.</p>
           </div>
           <div className="rounded-lg border border-white/10 bg-white/5 p-6">
             <Building2 className="h-9 w-9 text-best-gold" />
-            <h3 className="mt-4 text-2xl font-bold">Annual BEST Arabia Summit</h3>
+            <h3 className="mt-4 text-2xl font-bold">Annual BST Arabia Summit</h3>
             <p className="mt-3 leading-7 text-slate-200">Held every February with investment forums, trade exhibitions, country showcases, government roundtables, investor meetings, workshops, awards, and startup demo day.</p>
           </div>
           <div className="rounded-lg border border-white/10 bg-white/5 p-6">
@@ -233,7 +233,7 @@ export default function HomePage() {
           <SectionHeader
             eyebrow="Institutional ecosystem"
             title="Development finance, investment, and institutional partnerships"
-            description="BEST Arabia is designed to collaborate with institutional anchors and development partners including PIF, Saudi Development Bank, Saudi Fund for Development, SFID-aligned institutions, Islamic Development Bank, OIC organizations, export agencies, chambers, and MENA country institutions."
+            description="BST Arabia is designed to collaborate with institutional anchors and development partners including PIF, Saudi Development Bank, Saudi Fund for Development, SFID-aligned institutions, Islamic Development Bank, OIC organizations, export agencies, chambers, and MENA country institutions."
             align="center"
           />
           <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
@@ -250,7 +250,7 @@ export default function HomePage() {
       <section className="py-20">
         <div className="container-padded grid gap-10 lg:grid-cols-2">
           <div>
-            <SectionHeader eyebrow="Digital economy and AI" title="Intelligence for the new Silk Road 2030" description="BEST Arabia embraces artificial intelligence, big data, machine learning, digital payments, blockchain applications, smart transportation, smart logistics, smart supply chain, smart trade systems, predictive analytics, and digital transformation." />
+            <SectionHeader eyebrow="Digital economy and AI" title="Intelligence for the new Silk Road 2030" description="BST Arabia embraces artificial intelligence, big data, machine learning, digital payments, blockchain applications, smart transportation, smart logistics, smart supply chain, smart trade systems, predictive analytics, and digital transformation." />
             <div className="mt-8 flex flex-wrap gap-3">
               {["Artificial Intelligence", "Big Data", "Machine Learning", "Digital Payments", "Blockchain", "Smart Transportation", "Smart Logistics", "Smart Supply Chain", "Predictive Analytics"].map((item) => (
                 <span key={item} className="rounded-md bg-best-mist px-4 py-3 text-sm font-bold text-best-navy">{item}</span>

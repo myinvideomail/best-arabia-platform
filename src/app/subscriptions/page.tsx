@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { CheckCircle2, Crown, Gem } from "lucide-react";
 import { ButtonLink } from "@/components/ButtonLink";
 import { HeroSection } from "@/components/HeroSection";
@@ -8,7 +8,7 @@ import { heroImages } from "@/data/content";
 
 export const metadata: Metadata = {
   title: "Subscriptions",
-  description: "Subscribe to BEST Arabia with annual Standard and Premium membership plans.",
+  description: "Subscribe to BST Arabia with annual Standard and Premium membership plans.",
   alternates: { canonical: "/subscriptions" }
 };
 
@@ -18,7 +18,7 @@ const plans = [
     name: "Standard",
     price: "$100",
     icon: Gem,
-    description: "For SMEs, entrepreneurs, exporters, startups, and professionals entering the BEST Arabia ecosystem.",
+    description: "For SMEs, entrepreneurs, exporters, startups, and professionals entering the BST Arabia ecosystem.",
     benefits: [
       "Access to trade opportunities",
       "Marketplace and RFQ participation",
@@ -50,7 +50,7 @@ export default function SubscriptionsPage() {
   return (
     <>
       <HeroSection
-        eyebrow="BEST Arabia Subscriptions"
+        eyebrow="BST Arabia Subscriptions"
         title="Join the future frontier of the digital economy"
         subtitle="Subscribe yearly to access trade opportunities, investment opportunities, market intelligence, logistics solutions, advisory services, innovation programs, startup acceleration, FinTech solutions, and global networks."
         image={heroImages.technology}
@@ -61,7 +61,7 @@ export default function SubscriptionsPage() {
         <div className="container-padded">
           <SectionHeader
             eyebrow="Membership plans"
-            title="Choose your BEST Arabia annual subscription"
+            title="Choose your BST Arabia annual subscription"
             description="Payment collection can be connected to Stripe, PayPal, HyperPay, Moyasar, bank transfer, or an institutional payment gateway. The current flow captures subscription intent for follow-up."
             align="center"
           />

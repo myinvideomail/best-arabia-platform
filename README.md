@@ -1,6 +1,6 @@
-# BEST Arabia
+﻿# BST Arabia
 
-A complete BEST Arabia digital economy, inter-trade, investment, logistics, FinTech, innovation, entrepreneurship, summit, awards, marketplace, and CMS portal built with Next.js App Router, TypeScript, Tailwind CSS, Prisma, PostgreSQL, protected admin authentication, API routes, SEO metadata, optimized images, and bilingual English/Arabic UI support.
+A complete BST Arabia digital economy, inter-trade, investment, logistics, FinTech, innovation, entrepreneurship, summit, awards, marketplace, and CMS portal built with Next.js App Router, TypeScript, Tailwind CSS, Prisma, PostgreSQL, protected admin authentication, API routes, SEO metadata, optimized images, and bilingual English/Arabic UI support.
 
 ## Getting Started
 
@@ -35,7 +35,7 @@ npm run start
 
 ## cPanel Hosting
 
-Use the cPanel **Setup Node.js App** feature for the full production site. This is required because BEST Arabia uses API routes, Prisma, admin login, contact forms, newsletter capture, subscriptions, and database-backed CMS workflows.
+Use the cPanel **Setup Node.js App** feature for the full production site. This is required because BST Arabia uses API routes, Prisma, admin login, contact forms, newsletter capture, subscriptions, and database-backed CMS workflows.
 
 Recommended cPanel settings:
 
@@ -96,7 +96,7 @@ Plain `public_html` static hosting is not recommended for this version because b
 - `src/data` - Starter content for products, projects, events, sectors, partners, and articles
 - `src/lib` - Environment config, Prisma client, validation, security, submissions, and helpers
 - `prisma/schema.prisma` - Production PostgreSQL schema
-- `public/og-best-platform.svg` - Local Open Graph image asset
+- `public/og-bst-arabia-platform.svg` - Local Open Graph image asset
 
 ## Admin CMS
 

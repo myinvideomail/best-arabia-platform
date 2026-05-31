@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 
@@ -65,7 +65,7 @@ export function AdminPanel() {
       <section className="bg-best-mist py-20">
         <div className="container-padded max-w-xl rounded-lg bg-white p-8 shadow-premium">
           <p className="eyebrow">Admin</p>
-          <h1 className="mt-3 text-3xl font-bold text-best-navy">BEST Platform CMS Login</h1>
+          <h1 className="mt-3 text-3xl font-bold text-best-navy">BST Arabia CMS Login</h1>
           <form onSubmit={login} className="mt-8 grid gap-4">
             <input value={email} onChange={(event) => setEmail(event.target.value)} type="email" required placeholder="Admin email" className="focus-ring rounded-md border border-slate-300 px-4 py-3" />
             <input value={password} onChange={(event) => setPassword(event.target.value)} type="password" required placeholder="Password" className="focus-ring rounded-md border border-slate-300 px-4 py-3" />

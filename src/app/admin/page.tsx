@@ -1,9 +1,9 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { AdminPanel } from "@/components/AdminPanel";
 
 export const metadata: Metadata = {
   title: "Admin CMS",
-  description: "BEST Platform protected admin CMS workflow.",
+  description: "BST Arabia protected admin CMS workflow.",
   robots: { index: false, follow: false }
 };
 

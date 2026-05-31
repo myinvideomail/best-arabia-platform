@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Thermometer, Truck } from "lucide-react";
 import { ButtonLink } from "@/components/ButtonLink";
 import { HeroSection } from "@/components/HeroSection";
@@ -9,8 +9,8 @@ import { heroImages, logisticsInsights, logisticsServices, smartLogistics } from
 
 export const metadata: Metadata = {
   title: "Transportation & Logistics",
-  description: "BEST Arabia logistics corridor supports freight forwarding, trucking, warehousing, cold chain, shipment tracking, customs clearance, and route optimization.",
-  keywords: ["BEST Arabia logistics", "Red Sea logistics", "OIC logistics corridor", "freight forwarding", "route optimization"],
+  description: "BST Arabia logistics corridor supports freight forwarding, trucking, warehousing, cold chain, shipment tracking, customs clearance, and route optimization.",
+  keywords: ["BST Arabia logistics", "Red Sea logistics", "OIC logistics corridor", "freight forwarding", "route optimization"],
   alternates: { canonical: "/trade-transport-solutions" }
 };
 
@@ -20,7 +20,7 @@ export default function TradeTransportSolutionsPage() {
       <HeroSection
         eyebrow="Layer 3: Transportation & Logistics"
         title="A smart transportation, logistics, and supply chain corridor linking Saudi Arabia, MENA, Africa, and OIC countries"
-        subtitle="BEST Arabia simplifies cross-border movement with smart transportation, freight forwarding, trucking, warehousing, cold chain, shipment tracking, customs clearance, last-mile delivery, route optimization, and supply chain visibility."
+        subtitle="BST Arabia simplifies cross-border movement with smart transportation, freight forwarding, trucking, warehousing, cold chain, shipment tracking, customs clearance, last-mile delivery, route optimization, and supply chain visibility."
         image={heroImages.logistics}
         ctas={[{ label: "Book a Shipment", href: "/contact", variant: "light" }, { label: "Track Your Cargo", href: "#tracking", variant: "secondary" }, { label: "Request Logistics Quote", href: "/contact", variant: "secondary" }]}
       />
@@ -61,7 +61,7 @@ export default function TradeTransportSolutionsPage() {
       <RichInfoSection
         eyebrow="Operating model"
         title="A smart logistics layer connected to trade, investment, free zones, and institutional finance"
-        description="BEST Arabia is built around the idea that discovery, quote, shipment, tracking, trade finance, warehousing, proof of delivery, and smart supply chain intelligence should be connected in one sustainable business workflow."
+        description="BST Arabia is built around the idea that discovery, quote, shipment, tracking, trade finance, warehousing, proof of delivery, and smart supply chain intelligence should be connected in one sustainable business workflow."
         items={logisticsInsights}
       />
     </>
