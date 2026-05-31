@@ -1,0 +1,189 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum SubmissionType {
+  CONTACT
+  NEWSLETTER
+  RFQ
+  PRODUCT
+  INVESTMENT
+  LOGISTICS
+  PARTNER
+}
+
+enum PublishStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum SubscriptionPlan {
+  STANDARD
+  PREMIUM
+}
+
+model AdminUser {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Submission {
+  id        String         @id @default(cuid())
+  type      SubmissionType
+  name      String?
+  email     String?
+  company   String?
+  phone     String?
+  subject   String?
+  message   String?
+  payload   Json?
+  ipHash    String?
+  userAgent String?
+  createdAt DateTime       @default(now())
+}
+
+model NewsletterSubscriber {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  source    String?
+  consent   Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
+
+model SubscriptionIntent {
+  id        String           @id @default(cuid())
+  plan      SubscriptionPlan
+  amountUsd Int
+  name      String
+  email     String
+  company   String?
+  phone     String?
+  message   String?
+  status    String           @default("PENDING")
+  createdAt DateTime         @default(now())
+}
+
+model ProductListing {
+  id           String        @id @default(cuid())
+  name         String
+  country      String
+  supplier     String
+  category     String
+  productType  String
+  supplierType String
+  minimumOrder String
+  description  String?
+  image        String?
+  status       PublishStatus @default(DRAFT)
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+}
+
+model ProjectListing {
+  id          String        @id @default(cuid())
+  title       String
+  sector      String
+  size        String
+  location    String
+  description String
+  image       String?
+  status      PublishStatus @default(DRAFT)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+}
+
+model InvestmentCategory {
+  id            String                  @id @default(cuid())
+  name          String                  @unique
+  description   String?
+  order         Int                     @default(0)
+  subcategories InvestmentSubcategory[]
+  opportunities InvestmentOpportunity[]
+  createdAt     DateTime                @default(now())
+  updatedAt     DateTime                @updatedAt
+}
+
+model InvestmentSubcategory {
+  id            String                  @id @default(cuid())
+  name          String
+  description   String?
+  order         Int                     @default(0)
+  categoryId    String
+  category      InvestmentCategory      @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  opportunities InvestmentOpportunity[]
+  createdAt     DateTime                @default(now())
+  updatedAt     DateTime                @updatedAt
+
+  @@unique([categoryId, name])
+}
+
+model InvestmentOpportunity {
+  id            String                 @id @default(cuid())
+  name          String
+  categoryId    String
+  subcategoryId String?
+  country       String?
+  location      String?
+  ticketSize    String?
+  stage         String?
+  summary       String?
+  details       String?
+  contactName   String?
+  contactEmail  String?
+  contactPhone  String?
+  status        PublishStatus          @default(PUBLISHED)
+  category      InvestmentCategory     @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  subcategory   InvestmentSubcategory? @relation(fields: [subcategoryId], references: [id], onDelete: SetNull)
+  createdAt     DateTime               @default(now())
+  updatedAt     DateTime               @updatedAt
+
+  @@index([categoryId])
+  @@index([subcategoryId])
+}
+
+model ArticleListing {
+  id        String        @id @default(cuid())
+  slug      String        @unique
+  title     String
+  category  String
+  excerpt   String
+  content   String
+  image     String?
+  status    PublishStatus @default(DRAFT)
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+}
+
+model EventListing {
+  id          String        @id @default(cuid())
+  title       String
+  type        String
+  date        String
+  location    String
+  description String
+  image       String?
+  status      PublishStatus @default(DRAFT)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+}
+
+model PartnerListing {
+  id          String        @id @default(cuid())
+  name        String
+  category    String?
+  website     String?
+  description String?
+  status      PublishStatus @default(DRAFT)
+  createdAt   DateTime      @default(now())
+  updatedAt   DateTime      @updatedAt
+}
