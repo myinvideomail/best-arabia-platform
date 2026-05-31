@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/baseshkv/public_html/
+    - /bin/cp index.html $best-arabia-platform
+    - /bin/cp style.css $best-arabia-platform
