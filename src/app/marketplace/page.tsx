@@ -22,10 +22,6 @@ export default function MarketplacePage() {
         title="The premier digital marketplace connecting OIC, Africa, and global buyers and sellers"
         subtitle="BST Arabia facilitates seamless trade between exporters, importers, manufacturers, distributors, wholesalers, retailers, Saudi factories, and international buyers."
         image={heroImages.marketplace}
-        contentImage={{
-          src: "/images/baseera-partner-strip.png",
-          alt: "BST Arabia, Baseera SmartTech, Baseera Exhibition and Conferences, and Raha partners"
-        }}
         ctas={[
           { label: "Request for Quotation", href: "/contact", variant: "light" },
           { label: "List Your Company", href: "/contact", variant: "secondary" }

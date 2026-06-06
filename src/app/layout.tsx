@@ -4,6 +4,7 @@ import { Analytics } from "@/components/Analytics";
 import { ConsentBanner } from "@/components/ConsentBanner";
 import { LanguageProvider } from "@/components/LanguageProvider";
 import { Navbar } from "@/components/Navbar";
+import { GlobalBanner } from "@/components/GlobalBanner";
 import { Footer } from "@/components/Footer";
 import { siteConfig } from "@/lib/site";
 
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <LanguageProvider>
           <Analytics />
           <Navbar />
+          <GlobalBanner />
           <main>{children}</main>
           <Footer />
           <ConsentBanner />
