@@ -1,5 +1,6 @@
-﻿"use client";
+"use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, Search, X } from "lucide-react";
@@ -15,7 +16,16 @@ export function Navbar() {
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="container-padded flex h-20 items-center justify-between gap-4">
         <Link href="/" className="focus-ring flex items-center gap-3 rounded-md">
-          <span className="flex h-11 w-11 items-center justify-center rounded-md bg-best-green text-lg font-black text-white">B</span>
+          <span className="relative h-14 w-14 overflow-hidden rounded-md bg-white">
+            <Image
+              src="/images/baseera-smart-tech-logo.jpeg"
+              alt="Baseera Smart Tech logo"
+              fill
+              sizes="56px"
+              className="object-contain"
+              priority
+            />
+          </span>
           <span>
             <span className="block text-lg font-black tracking-normal text-best-navy">BST Arabia</span>
             <span className="block text-xs font-semibold uppercase tracking-[0.18em] text-best-gold">Connecting Horizons</span>
